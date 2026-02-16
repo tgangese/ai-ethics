@@ -1,4 +1,4 @@
-#personal AI learning ethics commitment:
+# personal AI learning ethics commitment:
 
 # I will use AI to:
 
