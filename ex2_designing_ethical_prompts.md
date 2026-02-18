@@ -144,4 +144,13 @@ Opportunity: Adding constraints like tone, audience, or purpose consistently acr
 # Loss of Creativity: 
     Over-specified prompts may reduce imaginative or diverse outputs, making responses formulaic.
 
+# Part C: Reflection
+
+# If you'd asked AI to "write ethical prompts" from the start, would you understand why they're ethical?
+
+A capital No, because when i came across the word "ethical prompts", i pause and think about it and also do some research, read documentation to know what it all about before using AI for deeper understanding.lets say i use AI at first to generate the answere without knowing what it is, i wouldnt have understood why they are ethical.
+
+# can you now design ethical prompts without AI?
+     Yes,with the experience now i should be able to design it ,though not to the perfection because i'm still learning, i can still use AI to sharpen my understand when necessary.
+
 

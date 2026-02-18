@@ -41,7 +41,7 @@ My function name is check_Palindrome, Imagine someone gives you a word, like mad
 
 
 # Implement your solution in Python
-
+``` python
 def check_palindrome(string):
 
     original = string
