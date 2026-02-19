@@ -85,5 +85,18 @@ You did a solid job tightening up the original underspecified prompt into someth
 By 2025, AI-generated video had become a central weapon in global conflicts. During the Israel-Iran escalation, a torrent of synthetic media flooded social platforms: fake videos of missile strikes and manipulated clips of downed planes were rapidly disseminated, often with little attempt at realism. This was AI slop in action: low-quality, fast-produced synthetic content that thrives not on credibility, but on speed and repetition. Similar tactics emerged in the India-Pakistan context, where a viral deepfake showed a Pakistani general appearing to concede defeat. In Los Angeles, protests over immigration raids were hijacked by waves of false content, including AI-generated videos of fabricated National Guard deployments and recycled clips miscaptioned by chatbots.
 
 
+# Part C: Deep Reflection
+
+# What happens when AI gives wrong info and you don't notice?
+ when AI gives wrong infomation and you don't notice, "For example" In a conversational session, if an AI makes a mistake and it's not corrected, it will treat that error as truth, it will end up misleading people, so peple sould validaate accuracy and keep in check whatever AI is giving you. 
+
+# How do you protect against this in real apps?
+AI is a powerful assistant but is not a replacement for human judgement,content should be reviewed and validated.
+
+# If you rely on AI to detect AI's problems, what's the flaw?
+If AI is trained on similar data, it will likely miss the same or share the same biases.so if you rely on AI to detect AI's problems, you may end up been a failure of logic.
+
+# Which human skills remain essential?
+  Critical thinking and the ability to break down problems into logical components. 
 
 
