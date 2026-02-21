@@ -1,4 +1,3 @@
-
 # Part A: The Critical Distinction
 
 # 1. Write down your honest answers:
@@ -37,8 +36,29 @@
 
 # Write pseudocode for a palindrome check
 
-My function name is check_Palindrome, Imagine someone gives you a word, like madam, or a number, like 121. Keep the original safe. Write it down exactly as it was given. Make a backwards version. Read the word or number from the end back to the beginning. For madam, reading backwards gives madam. For 121, reading backwards gives 121. For hello, reading backwards gives olleh. Compare the two versions. If the original and the backwards version are the same, then it’s a palindrome. If they are different, then it’s not a palindrome. Say the result. Example: madam “The value entered is a palindrome.” Example: hello “The value entered is not a palindrome.”
+FUNCTION check_Palindrome(value)
 
+    SET original_value ← value
+
+    CREATE reversed_value by reading original_value from end to beginning
+
+    IF original_value is equal to reversed_value THEN
+        DISPLAY "The value entered is a palindrome."
+    ELSE
+        DISPLAY "The value entered is not a palindrome."
+    END IF
+
+END FUNCTION
+
+
+BEGIN MAIN PROGRAM
+
+    DISPLAY "Enter a word or number: "
+    READ user_input
+
+    CALL check_Palindrome(user_input)
+
+END MAIN PROGRAM
 
 # Implement your solution in Python
 ``` python
