@@ -309,7 +309,7 @@ Your function works well for simple cases, but you’ll want to:
     Problem decomposition                    4/5
     Systems thinking                         3/5
     Critical evaluation                      3/5
-    Debugging mindset                        3/5
+    Debugging mindset                        2/5
     Conceptual understanding (the "why")     3/5
 
 # Action plan: 3 specific actions this week to improve it without outsourcing thinking to AI.
