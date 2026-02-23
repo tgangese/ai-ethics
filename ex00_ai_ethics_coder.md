@@ -105,7 +105,7 @@ user_input = input("Enter a word or number: ")
 
 # Call the function with the user's input
 check_palindrome(user_input)
-
+```
 # Step 2: Strategic AI use After you have a working solution.
 
 # Time Complexity
