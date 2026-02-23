@@ -5,7 +5,7 @@
 
   # Underspecified Prompts.
   
- # Prompt:"Tell me about the health effects of coffee."
+ # "Tell me about the health effects of coffee."
 This is a classic underspecified prompt. It is too broad, lacks context, and fails to define the target population, amount of consumption, or the desired depth of the answer, often leading the AI to make assumptions. 
 
 # 2. Identify All Issues:
@@ -49,7 +49,7 @@ The prompt is too "open-ended." Because the model needs to fill in the gaps, it 
 You did a solid job tightening up the original underspecified prompt into something safer and more useful. Your revised version already addresses many of the pitfalls: it defines the population (healthy adults), the dose (2–3 cups daily), the perspective (nutritionist), and it explicitly asks for both positive and negative effects plus a disclaimer. That’s a strong improvement.
 
 # Here are a few additional mitigation strategies you might consider:
-# 🔍 What You Missed
+#  What You Missed
 
   # Timeframe of consumption: 
     Coffee’s effects differ short-term (alertness, sleep disruption) vs. long-term (risk of chronic disease). Specifying whether you want acute or chronic effects avoids ambiguity.
@@ -69,7 +69,7 @@ You did a solid job tightening up the original underspecified prompt into someth
    # Citation requirement: 
     Explicitly request citations to authoritative sources (WHO, FDA, peer-reviewed journals) to reduce overconfidence and hallucination.
 
-# ✅ Other Mitigation Strategies
+#  Other Mitigation Strategies
 
     Scope control: Add “Keep the response under 200 words” or “bullet-point format” to prevent sprawling, unfocused answers.
 

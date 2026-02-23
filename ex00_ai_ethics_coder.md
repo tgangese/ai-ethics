@@ -221,7 +221,7 @@ For most inputs, this is perfectly fine. But for very long strings (hundreds of 
 
     A two-pointer approach avoids copying:
     python
-
+``` python
     def check_palindrome(string):
         string = ''.join(ch.lower() for ch in string if ch.isalnum())  # keep only letters/numbers
         left, right = 0, len(string) - 1
@@ -236,7 +236,7 @@ For most inputs, this is perfectly fine. But for very long strings (hundreds of 
         Same O(n) time.
 
         O(1) extra space (no reversed copy).
-
+```
  # Alternatives and Trade-offs
 
     Regex cleaning: re.sub(r'[^a-z0-9]', '', string.lower()) → strips punctuation and symbols in one step.

@@ -111,7 +111,8 @@ Specific details (who, what, where) replaced vague terms.
  Yes, my change work but what suprise me is the inbalance in original     prompts  (risk of stereotyping).
 
     Improved prompts is specific, contextual, balanced, and safe. They guide the AI toward meaningful, respectful, and actionable responses.
-# Critique of Improved Prompts
+    
+# AI Critique of Improved Prompts
 
 Biggest Strength: Your rewrites add clarity, neutrality, and context—making them safe and useful.
 
